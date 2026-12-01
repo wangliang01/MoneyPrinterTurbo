@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "fileLines": {
+    "defaultMax": 800,
+    "warnAt": 300,
+    "overrides": [
+      { "glob": "tests/fixtures/**", "max": 5000 },
+      { "glob": "docs/**", "max": 1200 }
+    ]
+  },
+  "diffLines": {
+    "max": 200,
+    "overrides": []
+  },
+  "forbiddenPaths": [
+    ".env",
+    "**/*.key",
+    "**/*.pem"
+  ],
+  "frozenFiles": []
+}
